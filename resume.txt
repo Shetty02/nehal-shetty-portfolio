@@ -1,0 +1,53 @@
+Nehal Shetty
+6351266005 | nehalshetty7@gmail.com | linkedin.com/in/nehal-shetty-255148143 | github.com/Shetty02
+
+Education
+Shroff S.R Rotary Institute of Chemical Technology Ankleshwar
+Bachelor of Engineering in Mechanical Engineering 2014 – 2018
+Acciojob Remote
+Full Stack Web Development Bootcamp (React, Node.js, MongoDB, SQL, DSA) March 2022 – Feb. 2023
+
+Experience
+React.js Developer May 2023 – Present
+Digipie Technologies LLP Surat, Gujarat
+• Developed and maintained scalable, responsive, and high-performance web applications using React.js, Next.js, TypeScript, and JavaScript across multiple production client projects
+• Developed responsive and reusable React components from Figma designs, collaborated with backend developers to integrate REST APIs, and delivered production-ready features across multiple client applications
+• Developed secure and data-driven frontend applications using Supabase, TanStack Query, React Hook Form, and Zod
+• Developed authentication flows, educator dashboard modules, subscription billing workflows, and integrated Stripe payment processing for subscription-based applications
+• Integrated AI-powered content generation workflows, template management features, and server-side APIs to enhance application functionality and user experience
+• Migrated a large-scale production application from JavaScript to TypeScript, improving maintainability, type safety, and developer productivity
+• Implemented frontend performance optimizations, reusable component architecture, responsive designs, and SEO improvements including dynamic sitemap generation
+• Resolved 200+ production issues across multiple applications while maintaining application stability and delivering high-quality releases
+• Participated in Agile development, sprint planning, code reviews, feature estimation, Git-based workflows, and mentored interns on production development practices
+
+MERN Stack Developer Intern March 2023 - April 2023
+Com.Bot - WhatsApp API, Bot Builder & Automation Surat, Gujarat
+• Developed responsive Login & Signup interfaces using React.js; developed WhatsApp automation (scheduling, bot triggers) using Node.js & Express.js
+• Designed MongoDB schemas with Mongoose ODM for user sessions, bot configs, and message logs
+• Full-cycle MERN development: REST API design -> MongoDB -> React frontend integration
+
+Projects
+RealChat - Real-Time Chat Application | Next.js, Node.js, MongoDB, Socket.IO, WebRTC GitHub | Live
+• Built a full-stack real-time chat application with JWT authentication, public chat rooms, private messaging, guest login, and real-time communication using Next.js, Node.js, MongoDB, and Socket.IO.
+• Implemented instant messaging, typing indicators, online user presence, browser notifications, emoji support, file sharing, friend requests, and user blocking.
+• Developed one-to-one audio and video calling using WebRTC with Socket.IO signaling, ICE candidate exchange, and peer-to-peer communication.
+• Designed reusable React Context providers, integrated REST APIs, managed real-time application state, and deployed the frontend on Vercel with a separate Render backend.
+
+Code-Deck WA (Online IDE) | React.js, JavaScript, Monaco Editor GitHub | Live
+• Built a browser-based multi-language online IDE using Monaco Editor with real-time code execution and input handling.
+• Implemented modular architecture using React Context API, dark/light themes, and shareable snippet URLs.
+• Designed a smooth in-browser coding experience without requiring user login; deployed the application on Vercel with CI/CD.
+
+Netflix-GPT | React.js, Redux Toolkit, TailwindCSS, OpenAI API, Firebase GitHub
+• Developed an AI-powered movie recommendation platform using OpenAI GPT API and dynamic prompts
+• Integrated TMDB API for real-time movie data and implemented Firebase authentication (Google OAuth) with Firestore watchlist persistence
+• Managed global state efficiently using Redux Toolkit; added skeleton loaders, infinite scroll, code splitting, and lazy loading
+
+Technical Skills
+Languages: JavaScript (ES6+), TypeScript, HTML5, CSS3, SQL
+Frameworks: React.js, Next.js, Node.js, Express.js, React Hooks, React Router DOM
+Data Fetching & Forms: TanStack Query (React Query), React Hook Form, Zod
+Styling: TailwindCSS, Bootstrap, Vite
+Database & Backend Services: Supabase (Auth, Database), MongoDB, Mongoose ODM
+Developer Tools: Git, GitHub, Postman, VS Code, Vercel, Netlify, Firebase
+Practices: Agile/Scrum, Responsive Design, Component-Based Architecture, Code Reviews, Performance Optimization
